@@ -52,11 +52,11 @@ El Random Forest ajustado obtuvo:
 
 | Métrica | Resultado aproximado |
 | --- | --- |
-| Accuracy en prueba | 72 % |
+| Accuracy en prueba | 71 % |
 | Baseline de clase mayoritaria en prueba | 59 % |
 | Recall de la clase con mayor pérdida | 68 % |
-| Precision de la clase con mayor pérdida | 65 % |
-| Accuracy en entrenamiento | 80,5 % |
+| Precision de la clase con mayor pérdida | 64 % |
+| Accuracy en entrenamiento | 90 % |
 
 La velocidad de entrada y la aceleración lateral fueron las variables con mayor importancia dentro del modelo.
 
@@ -68,7 +68,7 @@ Estas importancias describen cómo el modelo utiliza las variables: no demuestra
 - Las tandas de prueba corresponden a pilotos también presentes en entrenamiento.
 - Sin medición directa de freno y acelerador.
 - Precisión GPS insuficiente para estudiar algunas diferencias de trayectoria.
-- Referencias y umbrales calculados antes de la separación de los datos.
+- Dentro de la validación cruzada, las referencias y umbrales no se recalculan en cada fold.
 - Uso del conjunto de prueba para comparar modelos.
 
 Por estos motivos, los resultados deben interpretarse como exploratorios.
